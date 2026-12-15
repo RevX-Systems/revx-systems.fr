@@ -1,6 +1,6 @@
 {
-  "version": "0.9.1",
-  "url": "https://github.com/RevX-Systems/RevX-Setup/releases/download/v0.9.1/RevX_Update.zip",
-  "hash": "6caef98e4ef3378eada1244269da0d5045a66673902fa3506162923c7dd06079",
-  "changelog": "Mises à jour\n- Proposition de mise à jour plus courte, lisible sur les petits écrans\n- Nouveautés affichées après l'installation, dans une fenêtre dédiée\n- Bouton « Historique des versions » pour relire les nouveautés précédentes\nRevX Diag 0.6.5\n- Bosch MSE8.0 : une trentaine de paramètres supplémentaires ajoutés.\nAméliorations\n- Barre d'état à emplacements fixes, avec le bouton Connecter directement accessible.\n- Bouton Enregistrer distinct, avec son icône.\n- Signal visuel et sonore quand la sélection du véhicule est verrouillée.\n- Barre de repli du menu plus facile à saisir."
+  "version": "0.9.2",
+  "url": "https://github.com/RevX-Systems/RevX-Setup/releases/download/v0.9.2/RevX_Update.zip",
+  "hash": "5231927aaff5dd67207823d54f9fe4f982ca248195c1d0903ac5727b3c79dccb",
+  "changelog": "RevX Diag 0.7.0\nTableau de bord\n- Courbes réunies avec les tuiles : une pastille sur chaque tuile ajoute ou retire sa courbe.\n- Affichage en barre ou en mini-courbe, au choix sur chaque tuile.\n- Nouveau choix des tuiles, plein écran, avec recherche.\n- Tuiles réorganisables par glisser-déposer.\n- États moteur (voyants) sur les tuiles et tracés sous le graphe.\nCalculateurs\n- Segway : sortie du mode transport (bridage 25 km/h) dans Fonctions spéciales.\n- Delphi MT05.3 pris en charge.\n- Bosch MSE6.0 et ME17.8.10 : nombreux paramètres supplémentaires.\n- Détection automatique de la liaison du calculateur (MT05, MSE6.0).\n- Bosch MSE8.0 : lecture plus rapide et plus stable.\nCodes défaut\n- Distinction entre codes actuels et codes historiques.\nRelecture\n- Liste des paramètres allégée, défilement fluide."
 }
