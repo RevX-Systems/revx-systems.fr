@@ -1,6 +1,6 @@
 {
-  "version": "0.9.2",
-  "url": "https://github.com/RevX-Systems/RevX-Setup/releases/download/v0.9.2/RevX_Update.zip",
-  "hash": "5231927aaff5dd67207823d54f9fe4f982ca248195c1d0903ac5727b3c79dccb",
-  "changelog": "RevX Diag 0.7.0\nTableau de bord\n- Courbes réunies avec les tuiles : une pastille sur chaque tuile ajoute ou retire sa courbe.\n- Affichage en barre ou en mini-courbe, au choix sur chaque tuile.\n- Nouveau choix des tuiles, plein écran, avec recherche.\n- Tuiles réorganisables par glisser-déposer.\n- États moteur (voyants) sur les tuiles et tracés sous le graphe.\nCalculateurs\n- Segway : sortie du mode transport (bridage 25 km/h) dans Fonctions spéciales.\n- Delphi MT05.3 pris en charge.\n- Bosch MSE6.0 et ME17.8.10 : nombreux paramètres supplémentaires.\n- Détection automatique de la liaison du calculateur (MT05, MSE6.0).\n- Bosch MSE8.0 : lecture plus rapide et plus stable.\nCodes défaut\n- Distinction entre codes actuels et codes historiques.\nRelecture\n- Liste des paramètres allégée, défilement fluide."
+  "version": "0.9.3",
+  "url": "https://github.com/RevX-Systems/RevX-Setup/releases/download/v0.9.3/RevX_Update.zip",
+  "hash": "6b5878459377c517719e9dbcc80b03c80ca35e8364d7d62a5b9b177f54c1ebef",
+  "changelog": "RevX Diag 0.8.0\nTableau de bord\n- Préréglages d'affichage adaptés à l'intervention : Général, Stage 1, E85, Diagnostic.\n- Les valeurs du préréglage sont relevées en priorité, pour des enregistrements plus précis.\n- Sélection personnalisée mémorisée pour chaque calculateur.\nCalculateurs\n- Continental M3C pris en charge (Can-Am, Arctic Cat, Kymco, TGB) : paramètres en direct, lecture et effacement des codes défaut.\n- Préréglage utilisé indiqué au départ et tout au long de l'enregistrement."
 }
